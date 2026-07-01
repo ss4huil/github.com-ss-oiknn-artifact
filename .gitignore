@@ -1,0 +1,30 @@
+# Build artifacts (directory or symlink)
+build
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+
+# Large generated data directory is kept outside the repo via symlink
+NN/data
+NN/data/
+
+# Legacy / archived dataset directories (kept outside the repo)
+NN/OSMNY/
+NN/OSMNY_VORONOI/
+NN/OSMNY_VORONOI_NVAR/
+gowalla/
+secSelection/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporary experiment outputs (keep only archived results/)
+/tmp/1m_*.txt
+
+# OS files
+.DS_Store
+*~
